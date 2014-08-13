@@ -139,7 +139,7 @@ sspm コマンド（*S* ni *P* pet *M* anager）はユーザーがスニペッ�
 ###### sspm-publish
 
 ```bash
-    $ sspm publish {リポジトリ名} {リポジトリのURL}
+    $ sspm publish {リポジトリのURL}
 ```
 
 レジストラに新しくリポジトリを登録するためのコマンドです。URL には GitHub の Git リポジトリなどを指定することができます。
