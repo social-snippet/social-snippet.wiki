@@ -76,7 +76,7 @@ main.cの4行目にあるコメントに含まれる `@snip <...>` の部分が�
 
 ##### ssnip コマンド
 
-```shell
+```bash
     $ ssnip [options...]
 ```
 
@@ -85,7 +85,7 @@ ssnip コマンドは与えられたソースファイルに含まれるスニ�
 
 ###### 使用例: 標準入出力
 
-```shell
+```bash
     $ cat target_file | ssnip > snipped_file
 ```
 
@@ -93,7 +93,7 @@ ssnip コマンドは与えられたソースファイルに含まれるスニ�
 
 ###### オプション: ファイルパスを指定
 
-```shell
+```bash
     $ ssnip -i path/to/target_file -o path/to/snipped_file
 ```
 
@@ -101,11 +101,11 @@ ssnip コマンドは与えられたソースファイルに含まれるスニ�
 
 ###### オプション: パッチファイル
 
-```shell
+```bash
     $ cat target_file | ssnip -p > patch_file
 ```
 
-```shell
+```bash
     $ ssnip -p -i target_file -o patch_file
 ```
 
@@ -113,7 +113,7 @@ ssnip コマンドは与えられたソースファイルに含まれるスニ�
 
 ###### オプション: デーモン
 
-```shell
+```bash
     $ ssnip -d
 ```
 
@@ -122,7 +122,7 @@ ssnip コマンドは与えられたソースファイルに含まれるスニ�
 
 ##### sspm コマンド
 
-```shell
+```bash
     $ sspm {sub-command} [options...]
 ```
 
@@ -130,7 +130,7 @@ sspm コマンド（*S* ni *P* pet *M* anager）はユーザーがスニペッ�
 
 ###### sspm-install
 
-```shell
+```bash
     $ sspm install {リポジトリ名}
 ```
 
@@ -138,7 +138,7 @@ sspm コマンド（*S* ni *P* pet *M* anager）はユーザーがスニペッ�
 
 ###### sspm-publish
 
-```shell
+```bash
     $ sspm publish {リポジトリ名} {リポジトリのURL}
 ```
 
@@ -146,7 +146,7 @@ sspm コマンド（*S* ni *P* pet *M* anager）はユーザーがスニペッ�
 
 ###### sspm-unpublish
 
-```shell
+```bash
     $ sspm unpublish {削除リポジトリ名}
 ```
 
@@ -154,13 +154,13 @@ sspm コマンド（*S* ni *P* pet *M* anager）はユーザーがスニペッ�
 
 ###### sspm-search
 
-```shell
+```bash
     $ sspm search {検索キーワード}
 ```
 
 レジストラもしくはインストール済みのリポジトリから指定したキーワードにマッチするリポジトリを検索し一覧として表示します。例えば、以下のようにキーワードを指定したときは:
 
-```shell
+```bash
     $ sspm search math
 ```
 
@@ -178,7 +178,7 @@ sspm コマンド（*S* ni *P* pet *M* anager）はユーザーがスニペッ�
 
 ###### sspm-complete
 
-```shell
+```bash
     $ sspm complete {補完キーワード}
 ```
 
