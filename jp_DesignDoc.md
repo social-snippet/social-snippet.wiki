@@ -31,42 +31,42 @@ Social Snippet はライブラリをスニペットという形式で配布す�
 スニペットを挿入するときは、ソースコード中のコメントとしてスニペットファイルを指定するタグを記述します。例えば、以下のような snip_func という関数を含むソースファイル snip_func.c があり:
 
 ```c
-// file: snip_func.c
-void snip_func() {
-  // 処理
-}
+    // file: snip_func.c
+    void snip_func() {
+      // 処理
+    }
 ```
 
 同一のディレクトリに、以下のようなソースファイル main.c があるとき:
 
 ```c
-// file: main.c
-#include <stdio.h>
+    // file: main.c
+    #include <stdio.h>
 
-// @snip <./snip_func.c>
+    // @snip <./snip_func.c>
 
-int main() {
-  snip_func();
-  return 0;
-}
+    int main() {
+      snip_func();
+      return 0;
+    }
 ```
 
 main.cの4行目にあるコメントに含まれる `@snip <...>` の部分がスニペットファイルを指定するためのタグとなります。この場合、snip_func.c は main.c に対して以下のように挿入されます:
 
 ```c
-// file: main.c
-#include <stdio.h>
+    // file: main.c
+    #include <stdio.h>
 
-// @snippet <./snip_func.c>
-// file: snip_func.c
-void snip_func() {
-  // 処理
-}
+    // @snippet <./snip_func.c>
+    // file: snip_func.c
+    void snip_func() {
+      // 処理
+    }
 
-int main() {
-  snip_func();
-  return 0;
-}
+    int main() {
+      snip_func();
+      return 0;
+    }
 ```
 
 スニペットを挿入した後も、`@snippet <...>` という形でタグが残ることに注意してください。このタグを残すことにより、既に挿入されているスニペットを再度挿入してしまうことを防ぐことができます。
