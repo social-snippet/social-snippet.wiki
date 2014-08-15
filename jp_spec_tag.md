@@ -40,3 +40,32 @@ Prefix, Suffix は任意の文字列です。Prefix, Suffix と空白部分は�
 * `repo:path/to/file`
 * `repo:/path/to/file`
 
+
+### リポジトリのバージョン指定について
+
+#### バージョン文字列
+
+リポジトリのスニペットパスを指定するときに、リポジトリのバージョンを指定することができます。
+
+* `@snip <{repo}#{repo-version}:path/to/file>`
+* `@snippet <{repo}#{repo-version}:path/to/file>`
+
+##### 目的
+
+* ライブラリを開発するときに挿入するスニペットのバージョンを固定できるようにする
+* スニペット挿入時に自動的にバージョン情報を付与し、挿入されたスニペットのバージョンを確認できるようにする
+
+##### 記述例
+
+* `// @snip <my-repo#0.0.1:path/to/file.cpp>`
+* `# @snip <my-repo#1.2.3:path/to/file.rb>`
+
+##### VCS（Git など）の参照やハッシュ値を指定
+
+バージョン文字列には VCS の参照やハッシュ値を指定することができます
+
+* `// @snip <my-repo#master:path/to/file.cpp>`
+* `// @snip <my-repo#next:path/to/file.cpp>`
+* `// @snip <my-repo#d5ca5f:path/to/file.cpp>`
+* `# @snip <my-repo#f85fb7:path/to/file.rb>`
+
