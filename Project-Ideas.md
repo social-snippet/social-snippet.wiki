@@ -1,6 +1,6 @@
 # Project Ideas
 
-Hey, why don't you implement them? We need your contributions.
+Hey, why don't you implement them? We need your contributions :-)
 
 | Summary | References |
 | ------- | ---------- |
