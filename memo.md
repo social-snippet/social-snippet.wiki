@@ -1,6 +1,7 @@
 ============================================================
 ソーシャルなスニペットシステム "Social Snippet" 
 ============================================================
+
 Hiroyuki Sano
 (The University of Aizu, Computer Science and Engineering)
 
